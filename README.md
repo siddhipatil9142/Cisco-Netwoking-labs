@@ -62,18 +62,6 @@ You'll find different network topologies, configurations, experiments, and pract
 - Layer 3 / Multilayer Switches
 - PCs and other End Devices
 
-## What I'm Learning
-- How routers and switches work together.
-- How data travels between different networks.
-- How static and dynamic routing work.
-- How VLANs separate network traffic.
-- How trunk links carry multiple VLANs.
-- How inter-VLAN routing works.
-- How NAT and PAT translate IP addresses.
-- How ACLs control network traffic.
-- How DHCP automatically assigns IP addresses.
-- How network failover and redundancy work.
-
 ## About This Repository
 
 This is my personal networking practice repository, where I'm documenting what I learn, the configurations I try, and the topologies I build.
